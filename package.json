@@ -1,7 +1,0 @@
-{
-  "name": "networth-secure-backend",
-  "version": "2.0.0",
-  "description": "Stateless, zero-persistence Teller proxy with HMAC authentication",
-  "engines": { "node": "24.x" },
-  "dependencies": {}
-}
